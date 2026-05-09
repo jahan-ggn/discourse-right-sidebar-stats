@@ -1,0 +1,129 @@
+.tc-right-sidebar {
+  margin-top: 1em;
+
+  .rs-component {
+    border: 1px solid var(--primary-low);
+    border-radius: 16px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    box-shadow: none;
+    transform: none;
+    transition: none;
+  }
+
+  .rs-category-topics {
+    .badge-category__wrapper {
+      display: block;
+      margin-bottom: 0.85rem;
+      text-decoration: none;
+    }
+
+    .badge-category {
+      display: flex;
+      align-items: center;
+      padding: 0;
+      background: transparent;
+      gap: 0;
+    }
+
+    .d-icon-square-full {
+      display: none;
+    }
+
+    .badge-category__name {
+      color: var(--primary);
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+    }
+
+    .category-topics--content {
+      border-top: 1px solid var(--primary-low);
+      padding-top: 0.75rem;
+    }
+
+    .category-topics--topic {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      font-size: 0.95rem;
+      line-height: 1.5;
+      text-decoration: none;
+    }
+
+    .category-topics--posts-count {
+      display: none;
+    }
+  }
+
+  .rs-top-topics {
+    .top-topics__heading {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: var(--primary);
+    }
+
+    .top-topics__topic {
+      padding: 0.75rem 0;
+      border-bottom: 1px solid var(--primary-low);
+
+      &:last-child {
+        border-bottom: 0;
+        padding-bottom: 0;
+      }
+    }
+
+    .top-topics__topic-link {
+      font-weight: 500;
+      line-height: 1.45;
+      text-decoration: none;
+    }
+
+    .top-topics__date {
+      font-size: 0.8rem;
+    }
+  }
+  .stats-banner__wrapper {
+    color: var(--primary);
+    border: 1px solid var(--primary-low);
+    border-radius: 16px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    box-shadow: none;
+    transform: none;
+    transition: none;
+
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--primary-low);
+      padding-top: 0.75rem;
+    }
+
+    li {
+      padding: 0.75rem 0;
+      border-bottom: 1px solid var(--primary-low);
+
+      &:last-child {
+        border-bottom: 0;
+        padding-bottom: 0;
+      }
+    }
+  }
+
+  .stats-banner__title {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: var(--primary);
+  }
+
+  .stats-banner__stat {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+}

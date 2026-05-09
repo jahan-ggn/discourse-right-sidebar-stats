@@ -1,6 +1,7 @@
 en:
   theme_metadata:
-    description: Adds a forum statistics block and polished styling enhancements to
+    description:
+      Adds a forum statistics block and polished styling enhancements to
       the right sidebar theme component.
     settings:
-      example_setting: A description of a setting.
+      banner_title: "Title displayed at the top of the forum statistics block in the right sidebar."

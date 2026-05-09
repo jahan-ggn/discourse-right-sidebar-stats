@@ -1,2 +1,2 @@
-example_setting:
-  default: true
+banner_title:
+  default: "Forum Statistics"

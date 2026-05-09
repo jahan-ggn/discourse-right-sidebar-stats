@@ -2,4 +2,4 @@
 
 **Theme Summary**
 
-For more information, please see: **url to meta topic**
+Adds a forum statistics block and polished styling enhancements to the right sidebar theme component.
