@@ -1,0 +1,6 @@
+en:
+  theme_metadata:
+    description: Adds a forum statistics block and polished styling enhancements to
+      the right sidebar theme component.
+    settings:
+      example_setting: A description of a setting.
